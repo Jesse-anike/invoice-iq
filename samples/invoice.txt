@@ -1,0 +1,6 @@
+ACME OFFICE SUPPLIES LTD
+Invoice No: INV-2026-014
+Date: 2026-12-10
+Subtotal: 100.00
+Tax: 7.50
+Total: 107.50
